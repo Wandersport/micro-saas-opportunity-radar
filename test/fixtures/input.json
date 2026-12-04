@@ -1,0 +1,5 @@
+{
+  "queries": [],
+  "repositories": ["example/repo"],
+  "checkFunding": false
+}

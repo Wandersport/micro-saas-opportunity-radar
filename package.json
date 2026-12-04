@@ -1,0 +1,21 @@
+{
+  "name": "micro-saas-opportunity-radar",
+  "version": "0.1.0",
+  "description": "Small, budget-capped Apify research runs for micro-SaaS opportunities",
+  "type": "module",
+  "bin": {
+    "opportunity-radar": "./bin/opportunity-radar.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "REPORT-DEC-2026.md"
+  ],
+  "license": "MIT"
+}

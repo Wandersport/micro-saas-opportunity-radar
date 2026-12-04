@@ -1,5 +1,18 @@
 # Micro-SaaS Opportunity Radar · December 2026
 
+## December 4 follow-up: no verified Top 25
+
+At 17:18 UTC we started one capped run per source. Both Store listings returned HTTP 200 without authentication, but neither dataset contained a row. There are no new install counts, licenses, stars, or stale-day measurements to rank. The historical examples below are separate.
+
+| Public source | Exact search | Charge cap | Result |
+|---|---|---:|---|
+| [VS Code Extension Opportunity Finder](https://apify.com/wandersport/vscode-extension-opportunity-finder) | python, ai, csv; 15 per query; at least 10,000 installs | $0.30 | [FAILED](https://console.apify.com/view/runs/16VFbhkbmvfq2RCg8), 0 rows |
+| [GitHub Repo Commercial Analyzer](https://apify.com/wandersport/github-repo-commercial-analyzer) | mcp, automation; 12 per query; at least 500 stars | $0.20 | [FAILED](https://console.apify.com/view/runs/tq1XSnfwiKaeKQT6f), 0 rows |
+
+Both run records show one start event and zero analysis or dataset-item events. The active configuration included a paid start, a paid default dataset item and the primary analysis event. The deployed builds require the analysis event to be the only paid event. No retry was made.
+
+## Earlier December 4 attempt
+
 **Sprint17 · December 4, 2026 · 0 of 25 opportunities supported by the run data.** The two targeted Apify runs failed at billing validation. Their datasets contained zero rows, leaving no install, staleness, or commercial-gap figures to publish.
 
 ## The three measured figures

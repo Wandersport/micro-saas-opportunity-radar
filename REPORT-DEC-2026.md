@@ -1,53 +1,51 @@
-# Micro-SaaS Opportunity Radar · December 2026
+# Top 25: stale high-install VS Code extensions and commercial GitHub signals (December 2026)
 
-## December 4 follow-up: no verified Top 25
+Two paid Apify runs returned 35 extension listings and 20 repositories on December 4 UTC (December 5 in Madrid). The shortlist below ranks this sample, not the entire market.
 
-At 17:18 UTC we started one capped run per source. Both Store listings returned HTTP 200 without authentication, but neither dataset contained a row. There are no new install counts, licenses, stars, or stale-day measurements to rank. The historical examples below are separate.
+## Three leads worth investigating
 
-| Public source | Exact search | Charge cap | Result |
-|---|---|---:|---|
-| [VS Code Extension Opportunity Finder](https://apify.com/wandersport/vscode-extension-opportunity-finder) | python, ai, csv; 15 per query; at least 10,000 installs | $0.30 | [FAILED](https://console.apify.com/view/runs/16VFbhkbmvfq2RCg8), 0 rows |
-| [GitHub Repo Commercial Analyzer](https://apify.com/wandersport/github-repo-commercial-analyzer) | mcp, automation; 12 per query; at least 500 stars | $0.20 | [FAILED](https://console.apify.com/view/runs/tq1XSnfwiKaeKQT6f), 0 rows |
+- Python for VSCode: 6,779,587 installs, a 1.90/5 rating and 3,939 days since the last Marketplace update. Before building a replacement, ask where these users migrated.
+- CSV to JSON Converter: 67,860 installs, 2.90/5 and 2,328 days since update. Test its handling of a real messy CSV before assuming the listing needs a successor.
+- stablyai/orca: 156,435 stars, MIT license, and a push on the day of the snapshot. This is a signal to investigate integrations, not an abandoned project.
 
-Both run records show one start event and zero analysis or dataset-item events. The active configuration included a paid start, a paid default dataset item and the primary analysis event. The deployed builds require the analysis event to be the only paid event. No retry was made.
+## How the list was built
 
-## Earlier December 4 attempt
+[VS Code run](https://console.apify.com/view/runs/tfn58oizRgOMWBmME) · [35 source rows](https://api.apify.com/v2/datasets/IJEfyltDHmqhbOs7P/items?clean=true): python, ai, csv; 12 per query; at least 10,000 installs. [GitHub run](https://console.apify.com/view/runs/NcI8lvgCqBhq6BU7j) · [20 source rows](https://api.apify.com/v2/datasets/aZBffvy9rqTVVhd5u/items?clean=true): mcp, automation; 12 per query; at least 500 stars.
 
-**Sprint17 · December 4, 2026 · 0 of 25 opportunities supported by the run data.** The two targeted Apify runs failed at billing validation. Their datasets contained zero rows, leaving no install, staleness, or commercial-gap figures to publish.
+Exclude STANDARD rows; sort by the source Actor’s score descending, then days since update/push descending, then source URL ascending. Scores are screening heuristics, not valuations. Counts are cumulative, not active users or buyers; stale releases do not prove abandonment. Repository licenses are the SPDX labels reported by GitHub, not legal clearance.
 
-## The three measured figures
+| Rank | Listing | Score / 100 | Installs or stars | Marketplace rating or GitHub license | Days since release update or push |
+| ---: | --- | ---: | ---: | --- | ---: |
+| 1 | [Python for VSCode](https://marketplace.visualstudio.com/items?itemName=tht13.python) | 100 | 6,779,587 installs | 1.90/5 (39 ratings) | 3,939 |
+| 2 | [CSV to JSON Converter](https://marketplace.visualstudio.com/items?itemName=Chukwuamaka.csvtojson-converter) | 100 | 67,860 installs | 2.90/5 (10 ratings) | 2,328 |
+| 3 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 100 | 119,511 stars | MIT | 0 |
+| 4 | [stablyai/orca](https://github.com/stablyai/orca) | 100 | 156,435 stars | MIT | 0 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 80 | 316,584 stars | MIT | 3 |
+| 6 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 80 | 157,104 stars | Apache-2.0 | 1 |
+| 7 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 80 | 117,195 stars | MIT | 0 |
+| 8 | [morluto/rea](https://github.com/morluto/rea) | 80 | 489,572 stars | MIT | 0 |
+| 9 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 80 | 80,674 stars | MIT | 0 |
+| 10 | [Python Extended](https://marketplace.visualstudio.com/items?itemName=tushortz.python-extended-snippets) | 75 | 2,210,106 installs | 4.00/5 (4 ratings) | 3,935 |
+| 11 | [Python Preview](https://marketplace.visualstudio.com/items?itemName=dongli.python-preview) | 75 | 3,214,417 installs | 4.30/5 (27 ratings) | 2,992 |
+| 12 | [Simple CSV editor](https://marketplace.visualstudio.com/items?itemName=estivo.csv-editor) | 75 | 91,981 installs | 5.00/5 (1 ratings) | 2,553 |
+| 13 | [CSV to Markdown Table Converter](https://marketplace.visualstudio.com/items?itemName=Marchiore.csvtomarkdown) | 75 | 35,127 installs | 5.00/5 (4 ratings) | 2,480 |
+| 14 | [Python Extension Pack](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python-extension-pack) | 75 | 14,590,146 installs | 4.45/5 (20 ratings) | 1,852 |
+| 15 | [autoDocstring - Python Docstring Generator](https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring) | 75 | 18,022,461 installs | 4.91/5 (68 ratings) | 1,753 |
+| 16 | [CSV to Markdown Table](https://marketplace.visualstudio.com/items?itemName=phoihos.csv-to-md-table) | 75 | 34,469 installs | 5.00/5 (3 ratings) | 1,621 |
+| 17 | [Python Path](https://marketplace.visualstudio.com/items?itemName=mgesbert.python-path) | 75 | 2,062,952 installs | 4.33/5 (6 ratings) | 1,577 |
+| 18 | [AI](https://marketplace.visualstudio.com/items?itemName=Kush572.aiExample) | 75 | 14,461 installs | Unrated | 958 |
+| 19 | [ChatGPT - Genie AI](https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode) | 75 | 1,101,646 installs | 4.38/5 (149 ratings) | 810 |
+| 20 | [CSV to Table](https://marketplace.visualstudio.com/items?itemName=phplasma.csv-to-table) | 75 | 835,744 installs | 4.91/5 (11 ratings) | 748 |
+| 21 | [AREPL for python](https://marketplace.visualstudio.com/items?itemName=almenon.arepl) | 75 | 2,213,578 installs | 4.89/5 (110 ratings) | 745 |
+| 22 | [Python Environment Manager (deprecated)](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python-environment-manager) | 75 | 14,847,176 installs | 3.95/5 (38 ratings) | 697 |
+| 23 | [Python Indent](https://marketplace.visualstudio.com/items?itemName=KevinRose.vsc-python-indent) | 75 | 19,266,635 installs | 4.14/5 (65 ratings) | 646 |
+| 24 | [CSV Viewer](https://marketplace.visualstudio.com/items?itemName=mefisto04.csv-viewer) | 75 | 47,317 installs | 5.00/5 (2 ratings) | 595 |
+| 25 | [CodeGeeX: AI Coding Assistant](https://marketplace.visualstudio.com/items?itemName=aminer.codegeex) | 75 | 1,406,006 installs | 4.11/5 (98 ratings) | 459 |
 
-| Measure | Observed value |
-| --- | ---: |
-| Qualifying opportunities supported by the datasets | 0 of 25 |
-| VS Code run usage reported by Apify | $0.00008147 |
-| GitHub run usage reported by Apify | $0.00007307 |
+## Live Apify tools
 
-Total reported run usage was **$0.00015454**. Each run had a **$0.02** pay-per-event cap, **256 MB** of RAM, and a **45-second** timeout. The combined caps were **$0.04**, below the $0.05 Sprint17 ceiling. Both runs recorded one start event and zero analysis or dataset-item events.
-
-## Source runs
-
-| Source | Started (UTC) | Build | Status | Dataset | Run |
-| --- | --- | --- | --- | --- | --- |
-| VS Code Marketplace | 2026-12-04 17:00:35.490 | 1.0.3 | FAILED | `iBZhVcBrtrW8xNBxx` · 0 rows | [ab6jm8LVhwQIzTkQ6](https://console.apify.com/view/runs/ab6jm8LVhwQIzTkQ6) |
-| GitHub | 2026-12-04 17:00:35.532 | 1.0.3 | FAILED | `agNE2grDbCe7LIBAW` · 0 rows | [IEj8lV0aYG6Rawiet](https://console.apify.com/view/runs/IEj8lV0aYG6Rawiet) |
-
-The preceding run records showed VS Code CI smoke inputs for Python and CSV and a GitHub CI smoke input for MCP servers. The targeted report used one new run per source. The Store Actor was outside this report sample. [VS Code CI smoke](https://console.apify.com/view/runs/KAwRqHlMUdomkHkYT) · [GitHub CI smoke](https://console.apify.com/view/runs/MLbxKnpnP39e6x3Ce)
-
-## Screening and limitations
-
-- **VS Code Marketplace.** Searched for REST client, CSV, and Markdown extensions with a limit of 15 raw matches per query. The screen required 10,000 installs, at least 365 days since the last update, and an opportunity score of at least 60. A stale Marketplace listing would still require checking repository activity, native replacements, and current user friction. [Actor methodology](https://apify.com/wandersport/vscode-extension-opportunity-finder)
-- **GitHub.** Submitted `serverless-nextjs/serverless-next.js`, `pantsel/konga`, and `apiaryio/dredd` with a 1,000-star minimum, search disabled, and funding checks disabled. The intended screen was for a permissive license, a stale push, and a substantial unresolved backlog. Stars indicate interest, and GitHub's open-issues count includes open pull requests. A commercial gap would require evidence of recurring user needs and willingness to pay. [Actor methodology](https://apify.com/wandersport/github-repo-commercial-analyzer)
-- **Billing failure.** Each log required its $0.005 analysis event to be the only paid event. Both run pricing records listed an additional $0.00005 Actor-start event and $0.00001 per default dataset item. Both builds exited before delivering a row. At those listed prices, each cap would have covered at most three fully billed rows even after resolving the validation issue. This budget supports a small sample, and the empty datasets leave the 25-entry target unfilled. [VS Code run log](https://console.apify.com/view/runs/ab6jm8LVhwQIzTkQ6#log) · [GitHub run log](https://console.apify.com/view/runs/IEj8lV0aYG6Rawiet#log)
-
-## What earlier December datasets actually showed
-
-These are historical candidates, not results from the two failed December 4 runs. They are starting points for interviews, not proof of abandonment, acquisition availability, or paid demand.
-
-| Candidate | Observed signal | Model score | What to investigate |
-|---|---|---:|---|
-| [Python for VSCode](https://marketplace.visualstudio.com/items?itemName=tht13.python) | 6,776,834 installs; 1.90/5; 3,935 days since update | 100 | Check whether users have already migrated to Microsoft’s maintained Python tooling. |
-| [Python Environment Manager (deprecated)](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python-environment-manager) | 14,834,324 installs; 3.95/5; 694 days since update | 75 | The listing explicitly says deprecated. Look for an unmet migration need before building a replacement. |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,769 stars; classified as an enterprise pain signal | 70 | Test whether teams need help evaluating this catalogue. Stars and open issues do not establish willingness to pay. |
-
-Sources: [December 1 VS Code run](https://console.apify.com/view/runs/KAwRqHlMUdomkHkYT) and [December 3 GitHub run](https://console.apify.com/view/runs/MLbxKnpnP39e6x3Ce). Counts reflect those snapshots, not current users.
+- [website-redesign-lead-scorer](https://apify.com/wandersport/website-redesign-lead-scorer)
+- [vscode-extension-opportunity-finder](https://apify.com/wandersport/vscode-extension-opportunity-finder)
+- [github-repo-commercial-analyzer](https://apify.com/wandersport/github-repo-commercial-analyzer)
+- [apify-store-opportunity-finder](https://apify.com/wandersport/apify-store-opportunity-finder)
+- [eu-remote-tech-jobs-monitor](https://apify.com/wandersport/eu-remote-tech-jobs-monitor)

@@ -41,11 +41,11 @@ An `--input` JSON object replaces the starter input. Use the Actor's input schem
 
 ## Run limits and output
 
-Each `run` uses 256 MB, a 45-second timeout, and an Apify pay-per-event cap of $0.02. Use `--max-usd` to lower the cap. The CLI checks the Actor's published event pricing before starting a run. At $0.005 per row, the full cap covers up to four rows when only the analysis event is billed. Each command has its own cap. [Apify run API](https://docs.apify.com/api/v2/actors-runs-post)
+Each `run` uses 256 MB, a 45-second timeout, and a $0.02 pay-per-event cap. Use `--max-usd` to lower it. With one $0.00005 start and $0.005 per delivered row, the default cap covers three rows. The CLI verifies the active prices before starting. [Apify run API](https://docs.apify.com/api/v2/actors-runs-post)
 
 Standard output contains an object with the Actor name, run and dataset IDs, status, timestamps, reported billing metadata, and the Actor's dataset rows. A failed run can still contain partial rows and exits with status 1. Check recent Apify runs before retrying an ambiguous start error.
 
-On December 4, 2026, the live VS Code and GitHub builds rejected their published paid-event configuration. Store pricing metadata also disagreed with the event name documented by its deployed build. New runs require matching event configurations. Existing run records remain readable. [December 2026 report](REPORT-DEC-2026.md) · [Store build documentation and schema](https://api.apify.com/v2/acts/aZeNKknPEnmQp2FAk/builds/default)
+See the [December 2026 report](REPORT-DEC-2026.md) for run IDs, source metrics, and the difference between a screening signal and verified demand.
 
 ## Offline tests
 

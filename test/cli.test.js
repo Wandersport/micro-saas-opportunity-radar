@@ -56,6 +56,7 @@ function pricing(actor, extraEvents = {}) {
     startedAt: '2020-01-01T00:00:00Z',
     pricingPerEvent: { actorChargeEvents: {
       [actor.event]: { eventPriceUsd: 0.005 },
+      'apify-actor-start': { eventPriceUsd: 0.00005 },
       ...extraEvents,
     } },
   }] } };
@@ -140,7 +141,7 @@ test('extra paid events prevent a POST', async () => {
     path: `acts/${actor.id}`,
     response: pricing(actor, { 'apify-default-dataset-item': { eventPriceUsd: 0.00001 } }),
   }]);
-  await assert.rejects(main(['run', 'vscode'], context(api.fetch)), /only paid event/);
+  await assert.rejects(main(['run', 'vscode'], context(api.fetch)), /pricing differs/);
   api.verify();
 });
 

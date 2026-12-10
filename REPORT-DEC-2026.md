@@ -8,6 +8,12 @@ Two paid Apify runs returned 35 extension listings and 20 repositories on Decemb
 - CSV to JSON Converter: 67,860 installs, 2.90/5 and 2,328 days since update. Test its handling of a real messy CSV before assuming the listing needs a successor.
 - stablyai/orca: 156,435 stars, MIT license, and a push on the day of the snapshot. This is a signal to investigate integrations, not an abandoned project.
 
+## What we checked after publication (December 10)
+
+**Python for VSCode: don’t build a replacement on the install count alone.** The 14.6M-install Python Extension Pack in this sample [lists `ms-python.python` in its manifest](https://github.com/DonJayamanne/python-extension-pack/blob/master/package.json), not the `tht13.python` extension ranked first here. That rules out a direct dependency in version 1.7.0 of this particular pack; it does not tell us how other packs or past releases contributed installs. An [October 2026 issue](https://github.com/tht13/Python-vscode/issues/100) reports a missing run option, but the [extension’s documented scope](https://github.com/tht13/Python-vscode#readme) is snippets and linting. That report is evidence of user friction, not a budget for a successor.
+
+**CSV to JSON Converter: a better-defined problem, not a confirmed buyer.** A [Linux report](https://github.com/Chukwuamaka/csvtojson-converter/issues/1) includes a three-line CSV and says the extension reported success without creating the output file. A [separate M1 Mac report](https://github.com/Chukwuamaka/csvtojson-converter/issues/15) describes conversion failing where Windows worked. Neither report offers payment, and neither is a fresh reproduction. Before writing a replacement, verify the failure on a current setup and find out whether an existing free converter already solves it.
+
 ## How the list was built
 
 [VS Code run](https://console.apify.com/view/runs/tfn58oizRgOMWBmME) · [35 source rows](https://api.apify.com/v2/datasets/IJEfyltDHmqhbOs7P/items?clean=true): python, ai, csv; 12 per query; at least 10,000 installs. [GitHub run](https://console.apify.com/view/runs/NcI8lvgCqBhq6BU7j) · [20 source rows](https://api.apify.com/v2/datasets/aZBffvy9rqTVVhd5u/items?clean=true): mcp, automation; 12 per query; at least 500 stars.
